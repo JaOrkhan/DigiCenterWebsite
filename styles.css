@@ -16,7 +16,13 @@
     --header-h: 76px;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:auto;}
+  html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 12px;
+  }
+  html, body {
+  overflow-x: hidden;
+}
   body{
     font-family:'IBM Plex Sans', sans-serif;
     color:var(--ink);
@@ -371,18 +377,29 @@
     display:block; font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.08em;
     text-transform:uppercase; color:var(--ink-40); margin-bottom:7px;
   }
+  .field select,
   .field input[type=text], .field input[type=email], .field textarea{
     width:100%; border:1px solid var(--ink-15); padding:12px 14px; font-size:14px;
-    font-family:inherit; border-radius:2px; transition:border-color .15s ease;
+    font-family:inherit; border-radius:2px; transition:border-color .15s ease, box-shadow .15s ease;
     background:var(--white); color:var(--ink);
   }
   .field textarea{resize:vertical; min-height:80px;}
-  .field input:focus, .field textarea:focus{border-color:var(--teal); outline:none;}
-  .field.valid input{border-color:var(--teal);}
-  .field.invalid input{border-color:#b3413c;}
+  .field select{
+    appearance:none;
+    min-height:46px;
+    background-image:linear-gradient(45deg, transparent 50%, var(--ink-60) 50%), linear-gradient(135deg, var(--ink-60) 50%, transparent 50%);
+    background-position:calc(100% - 18px) calc(50% - 3px), calc(100% - 13px) calc(50% - 3px);
+    background-size:5px 5px, 5px 5px;
+    background-repeat:no-repeat;
+    box-shadow:inset 0 0 0 1px rgba(4,117,144,.04);
+  }
+  .field input:focus, .field textarea:focus, .field select:focus{border-color:var(--teal); outline:none; box-shadow:0 0 0 3px rgba(4,117,144,.10);}
+  .field.valid input, .field.valid select{border-color:var(--teal);}
+  .field.invalid input, .field.invalid select{border-color:#b3413c;}
   .field .msg{font-size:12px; margin-top:6px; min-height:14px;}
   .field.invalid .msg{color:#b3413c;}
   .field.valid .msg{color:var(--teal);}
+  .field[hidden]{display:none !important;}
 
   .phone-row{display:flex; gap:8px;}
   .country-select{
