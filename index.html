@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DigiCenter — IT Infrastructure &amp; Managed Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="scroll-spacer"></div>
+
+<header>
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="DigiCenter home">
+      <img src="images/Logo_dark.svg" alt="DigiCenter logo" class="brand-logo">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#hosting" data-i18n="nav.hosting">Hosting</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#network" data-i18n="nav.network">Network</a>
+      <a href="#security" data-i18n="nav.security">Security</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ru">RU</button>
+        <button data-lang="az">AZ</button>
+      </div>
+      <button class="btn open-booking" data-i18n="hero.cta">Book a consultation</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="scroll-content">
+  <div class="header-clear"></div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="hero.eyebrow">IT Infrastructure &amp; Managed Services</div>
+          <h1 data-i18n="hero.title">Infrastructure that keeps running.</h1>
+          <p class="sub" data-i18n="hero.subtitle">We build, audit, and operate the servers, networks, and security systems your business depends on.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-ghost open-booking" data-i18n="hero.cta">Book a consultation</button>
+            <a href="#services" class="btn btn-light" data-i18n="hero.cta2">View services</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 460 420">
+            <path class="flow-line" d="M230,210 L110,90" />
+            <path class="flow-line" d="M230,210 L350,90" />
+            <path class="flow-line" d="M230,210 L90,300" />
+            <path class="flow-line" d="M230,210 L370,300" />
+            <path class="flow-line" d="M230,210 L230,370" />
+
+            <circle class="node-ring" cx="230" cy="210" r="30"/>
+            <circle class="pulse" cx="230" cy="210" r="30"/>
+            <circle class="node-core hub" cx="230" cy="210" r="14"/>
+            <text class="node-label" x="230" y="255" text-anchor="middle">DIGICENTER</text>
+
+            <circle class="node-ring" cx="110" cy="90" r="18"/>
+            <circle class="node-core" cx="110" cy="90" r="7"/>
+            <text class="node-label" x="110" y="65" text-anchor="middle">HOSTING</text>
+
+            <circle class="node-ring" cx="350" cy="90" r="18"/>
+            <circle class="node-core" cx="350" cy="90" r="7"/>
+            <text class="node-label" x="350" y="65" text-anchor="middle">SERVERS</text>
+
+            <circle class="node-ring" cx="90" cy="300" r="18"/>
+            <circle class="node-core" cx="90" cy="300" r="7"/>
+            <text class="node-label" x="90" y="335" text-anchor="middle">NETWORK</text>
+
+            <circle class="node-ring" cx="370" cy="300" r="18"/>
+            <circle class="node-core" cx="370" cy="300" r="7"/>
+            <text class="node-label" x="370" y="335" text-anchor="middle">SECURITY</text>
+
+            <circle class="node-ring" cx="230" cy="370" r="18"/>
+            <circle class="node-core" cx="230" cy="370" r="7"/>
+            <text class="node-label" x="230" y="405" text-anchor="middle">IP-PHONE</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="servicesHead.eyebrow">What we do</div>
+          <h2 data-i18n="servicesHead.title">One team for the whole stack</h2>
+          <p data-i18n="servicesHead.sub">From the first cable to the last line of code — hosting, servers, networks, security, and telephony, built and kept running by DigiCenter.</p>
+          <p class="mono" style="margin-top:14px; font-size:11.5px; color:var(--ink-40);" data-i18n="servicesHead.hint">Tap a card to flip it</p>
+        </div>
+
+        <div class="cat-block reveal" id="hosting">
+          <div class="cat-head">
+            <span class="num">01</span>
+            <h3 data-i18n="hosting.title">Hosting</h3>
+            <span class="cat-desc" data-i18n="hosting.desc">Reliable hosting infrastructure, secured and audited end to end.</span>
+          </div>
+          <div class="card-grid">
+            <div class="card-flip" data-service="hosting.ssl.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="hosting.ssl.t">SSL Certificates</h4><p data-i18n="hosting.ssl.d">Issuance and renewal of SSL certificates to keep every connection encrypted.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="hosting.ssl.t">SSL Certificates</h4><p data-i18n="cardBack.hosting.ssl">Encryption set up and renewed before it ever expires.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+            <div class="card-flip" data-service="hosting.audit.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="hosting.audit.t">Hosting Audit</h4><p data-i18n="hosting.audit.d">A full review of your hosting environment — performance, security, and cost.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="hosting.audit.t">Hosting Audit</h4><p data-i18n="cardBack.hosting.audit">A clear report on what's slow, exposed, or overpriced.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+            <div class="card-flip" data-service="hosting.gpu.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="hosting.gpu.t">GPU Servers</h4><p data-i18n="hosting.gpu.d">Dedicated GPU servers sized for machine learning, rendering, and heavy compute.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="hosting.gpu.t">GPU Servers</h4><p data-i18n="cardBack.hosting.gpu">Sized to your workload, not oversold to you.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="cat-block reveal">
+          <div class="cat-head"><span class="num">02</span><h3 data-i18n="servers.title">Servers</h3></div>
+          <div class="card-grid">
+            <div class="card-flip" data-service="servers.audit.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="servers.audit.t">Server Audit</h4><p data-i18n="servers.audit.d">In-depth assessment of server health, configuration, and vulnerabilities.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="servers.audit.t">Server Audit</h4><p data-i18n="cardBack.servers.audit">We check it the way we'd check our own.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+            <div class="card-flip" data-service="servers.linux.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="servers.linux.t">Linux Server Setup</h4><p data-i18n="servers.linux.d">Installation and configuration of server software on Linux systems.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="servers.linux.t">Linux Server Setup</h4><p data-i18n="cardBack.servers.linux">Configured once, documented, and left stable.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="cat-block reveal">
+          <div class="cat-head"><span class="num">03</span><h3 data-i18n="web.title">Websites</h3></div>
+          <div class="card-grid">
+            <div class="card-flip" data-service="web.frontend.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="web.frontend.t">Frontend Development</h4><p data-i18n="web.frontend.d">Interfaces built for speed, clarity, and every screen size.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="web.frontend.t">Frontend Development</h4><p data-i18n="cardBack.web.frontend">Fast, clean, and easy to use on any device.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+            <div class="card-flip" data-service="web.backend.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="web.backend.t">Backend Development</h4><p data-i18n="web.backend.d">The systems and logic that keep your site running behind the scenes.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="web.backend.t">Backend Development</h4><p data-i18n="cardBack.web.backend">Solid systems logic that doesn't buckle under load.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="cat-block reveal" id="network">
+          <div class="cat-head"><span class="num">04</span><h3 data-i18n="network.title">Network</h3></div>
+          <div class="card-grid">
+            <div class="card-flip" data-service="network.setup.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="network.setup.t">Network Equipment Setup</h4><p data-i18n="network.setup.d">Configuration of routers, switches, and network hardware.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="network.setup.t">Network Equipment Setup</h4><p data-i18n="cardBack.network.setup">Routers and switches configured to actually talk to each other.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+            <div class="card-flip" data-service="network.audit.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="network.audit.t">Network Equipment Audit</h4><p data-i18n="network.audit.d">Assessment of existing network infrastructure and equipment.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="network.audit.t">Network Equipment Audit</h4><p data-i18n="cardBack.network.audit">Every device on the network, accounted for.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+            <div class="card-flip" data-service="network.turnkey.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="network.turnkey.t">Turnkey Site Setup</h4><p data-i18n="network.turnkey.d">Complete network and IT setup for a new site, from cabling to configuration.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="network.turnkey.t">Turnkey Site Setup</h4><p data-i18n="cardBack.network.turnkey">Walk into a finished site, not a construction zone.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="cat-block reveal" id="security">
+          <div class="cat-head"><span class="num">05</span><h3 data-i18n="security.title">Security</h3></div>
+          <div class="card-grid">
+            <div class="card-flip" data-service="security.mgmt.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="security.mgmt.t">Security Systems Management</h4><p data-i18n="security.mgmt.d">Ongoing management and monitoring of your security systems.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="security.mgmt.t">Security Systems Management</h4><p data-i18n="cardBack.security.mgmt">Watched daily, not installed and forgotten.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="cat-block reveal">
+          <div class="cat-head"><span class="num">06</span><h3 data-i18n="telephony.title">IP-Telephony</h3></div>
+          <div class="card-grid">
+            <div class="card-flip" data-service="telephony.setup.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="telephony.setup.t">IP-Phone Setup</h4><p data-i18n="telephony.setup.d">Deployment and configuration of IP telephony systems.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="telephony.setup.t">IP-Phone Setup</h4><p data-i18n="cardBack.telephony.setup">Lines deployed and tested before your team ever dials.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+            <div class="card-flip" data-service="telephony.audit.t"><div class="card-inner">
+              <div class="card-face card-face-front"><span class="flip-hint">↻</span><div class="mark"></div><h4 data-i18n="telephony.audit.t">Audit of IP-Phone</h4><p data-i18n="telephony.audit.d">Review of your IP telephony setup for reliability and call quality.</p></div>
+              <div class="card-face card-face-back"><div><h4 data-i18n="telephony.audit.t">Audit of IP-Phone</h4><p data-i18n="cardBack.telephony.audit">Dropped calls and dead spots, found and fixed.</p></div><button type="button" class="book-this" data-i18n="cardBack.cta">Ask about this</button></div>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="why">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="why.eyebrow">Why DigiCenter</div>
+          <h2 data-i18n="why.title">Built for uptime</h2>
+        </div>
+        <div class="why-grid reveal">
+          <div class="why-card"><div class="idx">01</div><h4 data-i18n="why.p1.t">End-to-end</h4><p data-i18n="why.p1.d">From cabling to code, one team handles the whole stack.</p></div>
+          <div class="why-card"><div class="idx">02</div><h4 data-i18n="why.p2.t">Audited</h4><p data-i18n="why.p2.d">Every system we touch gets audited, not just installed.</p></div>
+          <div class="why-card"><div class="idx">03</div><h4 data-i18n="why.p3.t">On call</h4><p data-i18n="why.p3.d">Support that responds when infrastructure can't wait.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <h2 data-i18n="contact.title">Let's talk infrastructure</h2>
+          <p class="sub" data-i18n="contact.subtitle">Tell us what you're running — we'll tell you how to make it more reliable.</p>
+          <div class="contact-detail">
+            <div class="row"><span class="label" data-i18n="contact.email">Email</span><span class="val">services@grmgroup.az</span></div>
+            <div class="row"><span class="label" data-i18n="contact.phone">Phone</span><span class="val">+994 50 664 63 24</span></div>
+          </div>
+        </div>
+        <div class="contact-right reveal">
+          <div class="contact-cta-panel">
+            <div class="big-eyebrow" data-i18n="contact.panelEyebrow">Free 20-minute call</div>
+            <h3 data-i18n="contact.panelTitle">Book a slot now</h3>
+            <p data-i18n="contact.panelSub">Pick a date, tell us what you run, and we'll take it from there.</p>
+            <button class="btn open-booking" style="width:100%; justify-content:center;" data-i18n="hero.cta">Book a consultation</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a href="#top" class="brand" aria-label="DigiCenter home">
+        <img src="images/Logo_white.svg" alt="DigiCenter logo" class="brand-logo footer-brand-logo">
+      </a>
+      <div class="tagline" data-i18n="footer.tagline">Infrastructure, hosting, and security — managed.</div>
+      <div class="rights">&copy; 2023 - <span id="year"></span> GRM Group Co. All rights reserved.<br>GRM Group Co. is a trade name operated by Ruslan Poluxin Aleksandrovich (TIN/VÖEN: 1605117482).</div>
+    </div>
+  </footer>
+</div>
+
+<button class="float-book open-booking" type="button">
+  <span class="ring"></span><span class="txt" data-i18n="hero.cta">Book a consultation</span>
+</button>
+
+<!-- BOOKING MODAL -->
+<div class="modal-overlay" id="bookingOverlay">
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+    <div class="modal-head">
+      <h3 id="bookingTitle" data-i18n="booking.title">Book a consultation</h3>
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    </div>
+    <form class="modal-body" id="bookingForm" novalidate>
+      <div class="modal-col-left">
+        <div class="field" id="fieldName">
+          <label data-i18n="booking.name">Name</label>
+          <input type="text" id="inputName" autocomplete="name" required>
+          <div class="msg"></div>
+        </div>
+        <div class="field" id="fieldEmail">
+          <label data-i18n="booking.email">Email</label>
+          <input type="email" id="inputEmail" autocomplete="email" required>
+          <div class="msg"></div>
+        </div>
+        <div class="field" id="fieldPhone">
+          <label data-i18n="booking.phone">Phone</label>
+          <div class="phone-row">
+            <button type="button" class="country-select" id="countryBtn">
+              <span class="country-flag" id="countryFlag">🇦🇿</span>
+              <span class="mono" id="countryDial">+994</span>
+              <span class="country-caret">▾</span>
+            </button>
+            <input type="text" id="inputPhone" inputmode="tel" autocomplete="tel-national" required>
+          </div>
+          <div class="country-dropdown" id="countryDropdown" hidden>
+            <input type="text" id="countrySearch" data-i18n-placeholder="booking.searchCountry" placeholder="Search country...">
+            <ul class="country-list" id="countryList"></ul>
+          </div>
+          <div class="msg"></div>
+        </div>
+        <div class="field" id="fieldComment">
+          <label data-i18n="booking.comment">Comment</label>
+          <textarea id="inputComment" data-i18n-placeholder="booking.commentPh" placeholder="What would you like to discuss?"></textarea>
+        </div>
+      </div>
+
+      <div class="modal-col-right">
+        <div class="field">
+          <label data-i18n="booking.pickDate">Pick a date</label>
+        </div>
+        <div class="cal-head">
+          <div class="cal-title" id="calTitle">July 2026</div>
+          <div class="cal-nav">
+            <button type="button" id="calPrev" aria-label="Previous month">←</button>
+            <button type="button" id="calNext" aria-label="Next month">→</button>
+          </div>
+        </div>
+        <div class="cal-grid" id="calDow"></div>
+        <div class="cal-grid" id="calGrid" style="margin-top:4px;"></div>
+        <div class="cal-legend">
+          <div class="li"><span class="sw free"></span><span data-i18n="booking.legendFree">Available</span></div>
+          <div class="li"><span class="sw booked"></span><span data-i18n="booking.legendBooked">Unavailable</span></div>
+          <div class="li"><span class="sw selected"></span><span data-i18n="booking.legendSelected">Selected</span></div>
+        </div>
+        <div class="selected-date-line" id="selectedDateLine" style="display:none;"></div>
+
+        <div class="submit-row" style="margin-top:22px;">
+          <button type="submit" class="btn" id="bookingSubmit" data-i18n="booking.submit">Confirm booking</button>
+          <span class="submit-msg" id="submitMsg"></span>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
